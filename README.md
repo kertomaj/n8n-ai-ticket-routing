@@ -1,6 +1,6 @@
 # Support ticket routing and SLA escalation
 
-[n8n portfolio](https://github.com/kertomaj) · Technical case study · 18 nodes
+[n8n portfolio](https://github.com/kertomaj) · 18 nodes
 
 A support inbox needs both an initial owner and a follow-up when a response is overdue. Two independent triggers handle those tasks.
 
